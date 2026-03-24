@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment
+.env
+
+# Data - keep structure but ignore contents
+data/*.md
+data/*.jsonl
+data/outbox/*
+data/avatar/*
+!data/.gitkeep
+!data/outbox/.gitkeep
+!data/avatar/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
